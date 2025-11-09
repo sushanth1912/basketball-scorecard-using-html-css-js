@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    text-align: center;
+    background-color: #023e8a;
+}
+
+
+@font-face {
+  font-family: myFont; 
+  src: url(CursedTimerUlil-Aznm.ttf); 
+}
+.score {
+    background: #0a0001;
+    font-size: 90px;
+    color: #F94F6D;
+    width: 120px;
+    margin: 20px;
+    font-family: myFont;
+    padding-top: 12px;
+    padding-bottom: 1px;
+    border-radius: 15px;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    
+}
+
+h3 {
+    font-family: myFont;
+}
+
+button {
+    font-family: myFont;
+    padding: 5px;
+    background-color: #023e8a;
+    border: 2px solid white;
+    color: white;
+    border-radius: 6px;
+}
